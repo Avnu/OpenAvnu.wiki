@@ -1,0 +1,1 @@
+Other than updating the latest gptp source code from Chris Hall, I also uploaded the Linux Plumbers conference presentation from this August. We're working on generating patches to the kernel to enable standard APIs to access the basic LAN controller AVB functionality (which will obsolete the kmod and libraries in this repository as a side-effect - on linux at least).
