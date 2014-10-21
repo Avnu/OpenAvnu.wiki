@@ -1,4 +1,3 @@
-
 This page contains status information for various AVB modules
 
 ## igb
@@ -9,23 +8,48 @@ Code is stable and production ready.
 
 ## MRP
 
+A daemon that supports IEEE802Q-2011 MSRP, MVRP and MMRP.
+
+Code is stable and production ready. valgrind has been run on it.
+
+Bugs: 
+- MSRP pdu packing, see this [issue](https://github.com/AVnu/Open-AVB/issues/83).
+
 ## gPTP
+
+A daemon that supports IEEE802.1AS-2011.
+
+Code is stable and seems to work. Reviewing whether it is production ready.
 
 ## MAAP
 
+A MAC Address Acquisition Protocol daemon as defined by IEEE1722-2011.
+
+Compiles. Exact status unknown at this time.
+
 ## simple talker
+
+Compiles. Exact status unknown at this time.
 
 ## simple listener
 
+Compiles. Exact status unknown at this time.
+
 ## jack
+
+Compiles. Exact status unknown at this time.
 
 ## gstreamer
 
+Compiles. Exact status unknown at this time.
+
 ## AVDECC Endpoint
+
+This module has not been started yet.
 
 ## AVTP
 
-* need a library for packing and unpack stream packets
+This module has not been started yet. It will consist of a library for packing and unpack stream packets
 
 ## KNOWN ISSUES
 * igb (lib) - The API to configure the Qav class shaper on HW needs to be re-worked. Plans are to change from the current percentage of bandwidth to instead have the application supply the TSpec parameters (the interval as well as expected packet size) to compute internally the media rate.
