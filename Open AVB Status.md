@@ -12,9 +12,6 @@ A daemon that supports IEEE802Q-2011 MSRP, MVRP and MMRP.
 
 Code is stable and production ready. valgrind has been run on it.
 
-Bugs: 
-- MSRP pdu packing, see this [issue](https://github.com/AVnu/Open-AVB/issues/83).
-
 ## gPTP
 
 A daemon that supports IEEE802.1AS-2011.
@@ -57,16 +54,14 @@ Code for packing/unpacking audio sample to/from AVTP Ethernet frame.
 
 This module has not been started yet. It will consist of a library for packing and unpack stream packets
 
-Bugs placeholder....
+## Issues
 
-## KNOWN ISSUES
+Refer to the Issues section of the github repository for a list of the latest issues.
+
+## ISSUES under review
+
 * igb (lib) - The API to configure the Qav class shaper on HW needs to be re-worked. Plans are to change from the current percentage of bandwidth to instead have the application supply the TSpec parameters (the interval as well as expected packet size) to compute internally the media rate.
 * igb (lib) The HiCredit calculation is broken. The value itself only matters functionally when something else is broken - e.g. the LAN driver does an TCP segmentation offload (64KB+ TCP send) on the best effort queue, sends a jumbo frame, or enables network proxy modes in firmware while the system is streaming AVB content. 
 * simple_talker.c - The example application relies on the timed transmission rather than the class shaper.
 
-## FUTURE PLANS
-* Improve the local control interface to the MRP daemon to client applications. The text-based interface via UDP is clumsy, and artificially limited to 1500 bytes (which doesn't work with large numbers of streams to manage).
-* Include 1722 library code to handle the various media encapsulation formats.
-* Include various 1722.1 daemons to manage multicast address allocation, device control.
-* Extend simple_talker.c to stream fully compliant 1722 SAF audio.
 
