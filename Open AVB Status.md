@@ -4,29 +4,37 @@ This page contains status information for various AVB modules
 
 An Intel NIC driver for linux that supports AVB requirements.
 
-Code is stable and production ready. Need to co-ordinate igb updates/fixes?
+Code is stable and production ready. Compiles under Travis Continuous Integration.
 
 ## MRP
 
 A daemon that supports IEEE802Q-2011 MSRP, MVRP and MMRP.
 
 Code is stable and production ready. valgrind has been run on it.
+Compiles under Travis Continuous Integration. Some CppUTests are automatically run.
+
+### MRPValidate
+
+A simple command line example program showing how to interact with mrpd.
+
+Compiles under Travis Continuous Integration. Works fine.
 
 ## gPTP
 
 A daemon that supports IEEE802.1AS-2011.
 
 Code is stable and production ready. May not be 100% compliant with IEEE802.1AS.
+Compiles under Travis Continuous Integration.
 
 ## MAAP
 
 A MAC Address Acquisition Protocol daemon as defined by IEEE1722-2011.
 
-Compiles. Exact status unknown at this time.
+Compiles under Travis Continuous Integration. Exact status unknown at this time. 
 
 ## simple talker
 
-Proof of concept talker code.
+Proof of concept talker code. Compiles under Travis Continuous Integration.
 
 Compiles. Exact status unknown at this time.
 
@@ -34,11 +42,11 @@ Compiles. Exact status unknown at this time.
 
 Proof of concept listener code.
 
-Compiles. Exact status unknown at this time.
+Compiles. Exact status unknown at this time. Compiles under Travis Continuous Integration.
 
 ## jack
 
-Compiles. Exact status unknown at this time.
+Compiles under Travis Continuous Integration. Exact status unknown at this time.
 
 ## gstreamer
 
