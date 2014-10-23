@@ -4,7 +4,7 @@ This page contains status information for various AVB modules
 
 An Intel NIC driver for linux that supports AVB requirements.
 
-Code is stable and production ready.
+Code is stable and production ready. Need to co-ordinate igb updates/fixes?
 
 ## MRP
 
@@ -19,7 +19,7 @@ Bugs:
 
 A daemon that supports IEEE802.1AS-2011.
 
-Code is stable and seems to work. Reviewing whether it is production ready.
+Code is stable and production ready. May not be 100% compliant with IEEE802.1AS.
 
 ## MAAP
 
@@ -29,9 +29,13 @@ Compiles. Exact status unknown at this time.
 
 ## simple talker
 
+Proof of concept talker code.
+
 Compiles. Exact status unknown at this time.
 
 ## simple listener
+
+Proof of concept listener code.
 
 Compiles. Exact status unknown at this time.
 
@@ -41,15 +45,19 @@ Compiles. Exact status unknown at this time.
 
 ## gstreamer
 
-Compiles. Exact status unknown at this time.
+Compile status unknown. Exact status unknown at this time.
 
 ## AVDECC Endpoint
 
 This module has not been started yet.
 
-## AVTP
+## AVTP library
+
+Code for packing/unpacking audio sample to/from AVTP Ethernet frame.
 
 This module has not been started yet. It will consist of a library for packing and unpack stream packets
+
+Bugs placeholder....
 
 ## KNOWN ISSUES
 * igb (lib) - The API to configure the Qav class shaper on HW needs to be re-worked. Plans are to change from the current percentage of bandwidth to instead have the application supply the TSpec parameters (the interval as well as expected packet size) to compute internally the media rate.
