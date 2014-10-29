@@ -10,8 +10,7 @@ Code is stable and production ready. Compiles under Travis Continuous Integratio
 
 A daemon that supports IEEE802Q-2011 MSRP, MVRP and MMRP.
 
-Code is stable and production ready. valgrind has been run on it.
-Compiles under Travis Continuous Integration. Some CppUTests are automatically run.
+Code is stable and production ready. valgrind has been run on it. Compiles under Travis Continuous Integration. Some CppUTests are automatically run. Coverity static analysis has no errors.
 
 ### MRPValidate
 
@@ -23,8 +22,7 @@ Compiles under Travis Continuous Integration. Works fine.
 
 A daemon that supports IEEE802.1AS-2011.
 
-Code is stable and production ready. May not be 100% compliant with IEEE802.1AS.
-Compiles under Travis Continuous Integration.
+Code is stable and production ready. May not be 100% compliant with IEEE802.1AS. Compiles under Travis Continuous Integration. Coverity static analysis reports many issues.
 
 ## MAAP
 
@@ -51,6 +49,10 @@ Compiles under Travis Continuous Integration. Exact status unknown at this time.
 ## gstreamer
 
 Compile status unknown. Exact status unknown at this time.
+
+## Wireless branch
+
+Wireless branch is quite different from the main branch.  Includes testing and bug fixes.  No major changes to the APIs.  Includes multi-port switch code.
 
 ## AVDECC Endpoint
 
