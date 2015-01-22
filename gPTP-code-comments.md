@@ -20,27 +20,27 @@ This page is a public site to politely record comments on the gPTP code base
 
 # Could Be Improved
 
-| Module | Function  | Submitter comment  | Reviewer comment  | Action  |
+| Description  | Submitter comment  | Reviewer comment  | Action  |
 |---|---|---|---|---|
 | Cleanup the message build/parse code – Could be much smaller and simpler using struct to represent message
-  |   |   |   |   |
+  | by ChrisH  |   |   |
 | Inconsistent Port Identity and Clock Identity code – in some code clock identity is treated as a string in others as a C++ object
-  |   |   |   |   |
+  | by ChrisH  |   |   |
 | Inconsistent timestamp mathematics – mixture of C++ operator overloading and macros
-  |   |   |   |   |
+  |  by ChrisH |   |   |
 | Timer API design and usage could be simplified
-  |   |   |   |   |
+  |  by ChrisH |   |   |
 | Change “low-level” APIs to conform to those in AVnu docs
-  |   |   |   |   |
+  |  by ChrisH |   |   |
 | Change #defines in code to conform to IEEE standards doc
-  |   |   |   |   |
+  |  by ChrisH |   |   |
 |   |   |   |   |   |
 
 
 # Minor Wishes
 
-| Module | Function  | Submitter comment  | Reviewer comment  | Action  |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Description  | Submitter comment  | Reviewer comment  | Action  |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
