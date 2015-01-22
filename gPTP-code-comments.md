@@ -35,6 +35,6 @@ This page is a public site to politely record comments on the gPTP code base
 
 | Description  | Submitter comment  | Reviewer comment  | Action  |
 |---|---|---|---|
-|   |   |   |   |
+| Encapsulate the formatting of data into byte buffers/byte streams into a small library of functions  | Levi  |   |   |
 |   |   |   |   |
 |   |   |   |   |
