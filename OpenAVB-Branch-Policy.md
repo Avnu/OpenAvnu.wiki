@@ -1,6 +1,6 @@
 # Branch Overview
 
-There are two permanent branches, `master` and `open-avb-next`. The permanent branches are supplemented by three different kinds of short-term temporary branches: _release branches_, __feature branches__, and _hotfix branches_.
+There are two permanent branches, `master` and `open-avb-next`. The permanent branches are supplemented by three different kinds of short-term temporary branches: _release branches_, _feature branches_, and _hotfix branches_.
 
 Temporary branches must be merged to their final destinations with the `--no-ff` flag to ensure that the history of the branches is preserved in the repository. After this final merge, they should be deleted.
 
