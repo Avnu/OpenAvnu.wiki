@@ -14,7 +14,7 @@ This page is a public site to politely record comments on the gPTP code base
 | Module | Function  | Submitter comment  | Reviewer comment  | Action  |
 |---|---|---|---|---|
 | [avbts_message.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_message.hpp)  | FollowUpTLV::toByteString()  | memcpy(byte_str, this, sizeof(*this)) operation looks weird (AndrewE)  |   |   |
-| [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | LinkLayerAddress::toOctetArray  | Method does not verify if pointer is valid. Might segfault(DavidC)  |   |   |   |
+| [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | LinkLayerAddress::toOctetArray and LinkLayerAddress(uint8_t *)  | Method does not verify if pointer is valid. Might segfault(DavidC)  |   |   |   |
 |   |   |   |   |   |
 
 
