@@ -36,5 +36,5 @@ This page is a public site to politely record comments on the gPTP code base
 | Description  | Submitter comment  | Reviewer comment  | Action  |
 |---|---|---|---|
 | Encapsulate the formatting of data into byte buffers/byte streams into a small library of functions  | Levi  |   |   |
-|   |   |   |   |
+| daemon_cl.cpp - Indent code between lines 273 and 323 (open-avb-next @ 56f990a)   | David  |   |   |
 |   |   |   |   |
