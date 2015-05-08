@@ -14,7 +14,7 @@ This page is a public site to politely record comments on the gPTP code base
 | Module | Function  | Submitter comment  | Reviewer comment  | Action  |
 |---|---|---|---|---|
 | [avbts_message.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_message.hpp)  | FollowUpTLV::toByteString()  | memcpy(byte_str, this, sizeof(*this)) operation looks weird (AndrewE)  |   |   |
-|   |   |   |   |   |
+| [avbts_osnet.hpp] | toOctetArray  | Method does not verify if pointer is valid. Might segfault  |   |   |   |
 |   |   |   |   |   |
 
 
@@ -36,5 +36,5 @@ This page is a public site to politely record comments on the gPTP code base
 | Description  | Submitter comment  | Reviewer comment  | Action  |
 |---|---|---|---|
 | Encapsulate the formatting of data into byte buffers/byte streams into a small library of functions  | Levi  |   |   |
-| daemon_cl.cpp - Indent code between lines 273 and 323 (open-avb-next @ 56f990a)   | David  |   |   |
+| [daemon_cl.cpp] Indent code between lines 273 and 323 (open-avb-next @ 56f990a)   | David  |   |   |
 |   |   |   |   |
