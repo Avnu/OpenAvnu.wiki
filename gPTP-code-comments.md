@@ -15,6 +15,8 @@ This page is a public site to politely record comments on the gPTP code base
 |---|---|---|---|---|
 | [avbts_message.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_message.hpp)  | FollowUpTLV::toByteString()  | memcpy(byte_str, this, sizeof(*this)) operation looks weird (AndrewE)  |   |   |
 | [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | LinkLayerAddress::toOctetArray and LinkLayerAddress(uint8_t *)  | Method does not verify if pointer is valid. Might segfault(DavidC)  |   |   |   |
+| [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | InterfaceName::~InterfaceName()  | destructor does not delete this->name created at the constructor (DavidC) |   |   |   |
+| [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | InterfaceName::toString | if string is null, strncpy might fail silently and the method returns successfully (DavidC)  |   |   |   |
 |   |   |   |   |   |
 
 
