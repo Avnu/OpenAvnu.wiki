@@ -41,3 +41,4 @@ This page is a public site to politely record comments on the gPTP code base
 | Encapsulate the formatting of data into byte buffers/byte streams into a small library of functions  | Levi  |   |   |
 | [daemon_cl.cpp] Indent code between lines 273 and 323 (open-avb-next @ 56f990a)   | David  |   |   |
 | add comments describing difference between linux_hal_common.cpp and linux_hal_genric.cpp  | AndrewE   |   |   |
+| ieee1588port.cpp has different indentation throughout the file. Some are using 2 spaces and some are using 1 tab of 4 spaces. | DavidC |   |   | 
