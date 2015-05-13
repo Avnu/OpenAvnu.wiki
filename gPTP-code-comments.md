@@ -33,6 +33,7 @@ This page is a public site to politely record comments on the gPTP code base
 | Change #defines in code to conform to IEEE standards doc |  by ChrisH |   |   |
 | Remove duplicate struct gPtpTimeData defns  | by AndrewE  |   |   |   |
 | Magic numbers at [ieee1588Port](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L108) constructor  | by DavidC  |   |   |   | 
+| Method [IEEE1588Port::recoverPort](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L899) doesnt do anything. Just returns.  | by DavidC  |   |   |   |
 |   |   |   |   |   |
 
 
