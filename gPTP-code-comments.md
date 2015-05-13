@@ -37,6 +37,8 @@ This page is a public site to politely record comments on the gPTP code base
 | Method [IEEE1588Port::addForeignMaster](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L268) not implemented. | by DavidC |   |   |   | 
 | Method [IEEE1588Port::removeForeignMaster](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L269) not implemented. | by DavidC |   |   |   | 
 | Method [IEEE1588Port::removeForeignMasterAll](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L270) not implemented. | by DavidC |   |   |   | 
+| Method [IEEE1588Port::getParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L308) not implemented. | by DavidC |   |   |   | 
+| Method [IEEE1588Port::setParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L309) not implemented. | by DavidC |   |   |   | 
 |   |   |   |   |   |
 
 
