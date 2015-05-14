@@ -40,7 +40,9 @@ This page is a public site to politely record comments on the gPTP code base
 | Method [IEEE1588Port::removeForeignMasterAll](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L270) not implemented. | by DavidC |   |   |   | 
 | Method [IEEE1588Port::getParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L308) not implemented. | by DavidC |   |   |   | 
 | Method [IEEE1588Port::setParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L309) not implemented. | by DavidC |   |   |   | 
+| Magic number being added to [messageType](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L520)  |  by DavidC  |   |   |   |
 |   |   |   |   |   |
+
 
 
 # Minor Wishes
