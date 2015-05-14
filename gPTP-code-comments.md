@@ -54,4 +54,5 @@ This page is a public site to politely record comments on the gPTP code base
 | add comments describing difference between linux_hal_common.cpp and linux_hal_genric.cpp  | AndrewE   |   |   |
 | ieee1588port.cpp has different indentation throughout the file. Some functions are using 2 spaces and some are using 1 tab of 4 spaces. | DavidC |   |   |
 | Evaluate commented code at [IEEE1588Port::becomeSlave] (https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L944) | DavidC |  |  | 
-| Evaluate commented code at [PTPMessageCommon::buildCommonHeader](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L521) | DavidC |   |   |   | 
+| Evaluate commented code at [PTPMessageCommon::buildCommonHeader](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L521) | DavidC |   |   |
+| Remove the double semi-colon at [PTPMessageCommon::getTimestampCounterValue](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_message.hpp#L207). Probably a typo. | DavidC |  |  | 
