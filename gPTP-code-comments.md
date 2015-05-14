@@ -41,7 +41,13 @@ This page is a public site to politely record comments on the gPTP code base
 | Method [IEEE1588Port::getParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L308) not implemented. | by DavidC |   |   |   | 
 | Method [IEEE1588Port::setParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L309) not implemented. | by DavidC |   |   |   | 
 | Magic number being added to [messageType](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L520)  |  by DavidC  |   |   |   |
+| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L98)  | by DavidC  |   |   |   |
+| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L99)  | by DavidC  |   |   |   |
+| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L117)  | by DavidC  |   |   |   |
+| Magic number at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L237)  | by DavidC  |   |   |   |
+| Remove commented code at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L245) if not in use  | by DavidC  |   |   |   |
 |   |   |   |   |   |
+
 
 
 
