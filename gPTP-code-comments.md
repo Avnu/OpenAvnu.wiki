@@ -46,6 +46,7 @@ This page is a public site to politely record comments on the gPTP code base
 | Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L117)  | by DavidC  |   |   |   |
 | Magic number at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L237)  | by DavidC  |   |   |   |
 | Remove commented code at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L245) if not in use  | by DavidC  |   |   |   |
+| Duplicated define at [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/IPCListener.cpp#L39) from [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/ipcdef.hpp#L44) | by DavidC  |   |   |   |
 |   |   |   |   |   |
 
 
