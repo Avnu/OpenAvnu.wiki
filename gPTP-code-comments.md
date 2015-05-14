@@ -18,7 +18,7 @@ This page is a public site to politely record comments on the gPTP code base
 | [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | InterfaceName::~InterfaceName()  | destructor does not delete this->name created at the constructor (DavidC) |   |   |   |
 | [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | InterfaceName::toString | if string is null, strncpy might fail silently and the method returns successfully (DavidC)  |   |   |   |
 | [ieee1588port.cpp](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L176) | IEEE1588Port::serializeState | The return semantic is confusing. First if (line 176) returns true when the pointer is null. Other ifs test if *count has room first and then set to return to false when it fails to write to buf. (DavidC)  |   |   |   |
-| [PTPMessageCommon](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L522) | correctionField assumes Little-endian Machine  | PTPMessageCommon::buildCommonHeader  | We should be able to detect endianness either in compile or run time and set this value accordingly  |   | 
+| [PTPMessageCommon](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L522) | PTPMessageCommon::buildCommonHeader  | correctionField assumes Little-endian Machine. We should be able to detect endianness either in compile or run time and set this value accordingly  |   |   | 
 |   |   |   |   |   |
 
 
