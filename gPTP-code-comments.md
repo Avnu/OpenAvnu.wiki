@@ -49,6 +49,7 @@ This page is a public site to politely record comments on the gPTP code base
 | Duplicated define at [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/IPCListener.cpp#L39) from [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/ipcdef.hpp#L44) | by DavidC  |   |   |
 | [ClockIdentity](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L94) set() doesn't have matching get(). getIdentityString() should have matching setIDentityString() | by DavidC  |   |   |
 | Should msg pointer be const at [IEEE1588Port::setLastSync(PTPMessageSync *msg)](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L313) ? | by DavidC  |   |   |
+| [HWTimestamper_final](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L311) not used  | by DavidC  |   |   |
 |   |   |   |   |
 
 
