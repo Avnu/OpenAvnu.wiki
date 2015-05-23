@@ -25,29 +25,29 @@ This page is a public site to politely record comments on the gPTP code base
 # Could Be Improved
 
 | Description  | Submitter comment  | Reviewer comment  | Action  |
-|---|---|---|---|---|
+|---|---|---|---|
 | Cleanup the message build/parse code – Could be much smaller and simpler using struct to represent message | by ChrisH  |   |   |
 | Inconsistent Port Identity and Clock Identity code – in some code clock identity is treated as a string in others as a C++ object | by ChrisH  |   |   |
 | Inconsistent timestamp mathematics – mixture of C++ operator overloading and macros |  by ChrisH |   |   |
 | Timer API design and usage could be simplified |  by ChrisH |   |   |
 | Change “low-level” APIs to conform to those in AVnu docs |  by ChrisH |   |   |
 | Change #defines in code to conform to IEEE standards doc |  by ChrisH |   |   |
-| Remove duplicate struct gPtpTimeData defns  | by AndrewE  |   |   |   |
-| Magic numbers at [ieee1588Port](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L108) constructor  | by DavidC  |   |   |   | 
-| Method [IEEE1588Port::recoverPort](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L899) doesnt do anything. Just returns.  | by DavidC  |   |   |   |
-| Method [IEEE1588Port::addForeignMaster](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L268) not implemented. | by DavidC |   |   |   | 
-| Method [IEEE1588Port::removeForeignMaster](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L269) not implemented. | by DavidC |   |   |   | 
-| Method [IEEE1588Port::removeForeignMasterAll](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L270) not implemented. | by DavidC |   |   |   | 
-| Method [IEEE1588Port::getParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L308) not implemented. | by DavidC |   |   |   | 
-| Method [IEEE1588Port::setParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L309) not implemented. | by DavidC |   |   |   | 
-| Magic number being added to [messageType](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L520)  |  by DavidC  |   |   |   |
-| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L98)  | by DavidC  |   |   |   |
-| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L99)  | by DavidC  |   |   |   |
-| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L117)  | by DavidC  |   |   |   |
-| Magic number at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L237)  | by DavidC  |   |   |   |
-| Remove commented code at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L245) if not in use  | by DavidC  |   |   |   |
-| Duplicated define at [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/IPCListener.cpp#L39) from [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/ipcdef.hpp#L44) | by DavidC  |   |   |   |
-|   |   |   |   |   |
+| Remove duplicate struct gPtpTimeData defns  | by AndrewE  |   |   |
+| Magic numbers at [ieee1588Port](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L108) constructor  | by DavidC  |   |   |
+| Method [IEEE1588Port::recoverPort](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588port.cpp#L899) doesnt do anything. Just returns.  | by DavidC  |   |   |
+| Method [IEEE1588Port::addForeignMaster](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L268) not implemented. | by DavidC |   |   |
+| Method [IEEE1588Port::removeForeignMaster](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L269) not implemented. | by DavidC |   |   |
+| Method [IEEE1588Port::removeForeignMasterAll](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L270) not implemented. | by DavidC |   |   |
+| Method [IEEE1588Port::getParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L308) not implemented. | by DavidC |   |   |
+| Method [IEEE1588Port::setParentLastSyncSequenceNumber](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L309) not implemented. | by DavidC |   |   |
+| Magic number being added to [messageType](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L520)  |  by DavidC  |   |   |
+| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L98)  | by DavidC  |   |   |
+| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L99)  | by DavidC  |   |   |
+| Improve code clarity at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L117)  | by DavidC  |   |   |
+| Magic number at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L237)  | by DavidC  |   |   |
+| Remove commented code at [buildPTPMessage](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L245) if not in use  | by DavidC  |   |   |
+| Duplicated define at [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/IPCListener.cpp#L39) from [OUTSTANDING_MESSAGES](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/windows/daemon_cl/ipcdef.hpp#L44) | by DavidC  |   |   |
+|   |   |   |   |
 
 
 
