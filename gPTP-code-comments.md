@@ -50,7 +50,7 @@ This page is a public site to politely record comments on the gPTP code base
 | [ClockIdentity](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L94) set() doesn't have matching get(). getIdentityString() should have matching setIDentityString() | by DavidC  |   |   |
 | Should msg pointer be const at [IEEE1588Port::setLastSync(PTPMessageSync *msg)](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/avbts_port.hpp#L313) ? | by DavidC  |   |   |
 | [HWTimestamper_final](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L311) not used  | by DavidC  |   |   |
-| Should we remove unused code as for instance [scaledNs](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_message.hpp#L322)  | by DavidC  |   |   | 
+| Should we remove unused code as for instance [scaledNs](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_message.hpp#L322) ? | by DavidC  |   |   | 
 |   |   |   |   |
 
 
