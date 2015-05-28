@@ -52,7 +52,7 @@ This page is a public site to politely record comments on the gPTP code base
 | [HWTimestamper_final](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L311) not used  | by DavidC  |   |   |
 | Should we remove unused code as for instance [scaledNs](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_message.hpp#L322) ? | by DavidC  |   |   |
 | [HWTimestamper_get_extderror](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L343) not in use.  | by DavidC  |   |   |
-| Remove [HWTimestamper_get_extclk_offset](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L336). It was a hack to get a specific board working.  |   |   |   | 
+| Remove [HWTimestamper_get_extclk_offset](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ieee1588.hpp#L336). It was a hack to get a specific board working.  | by DavidC |   |   | 
 |   |   |   |   |
 
 
