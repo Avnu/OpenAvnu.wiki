@@ -17,7 +17,7 @@ This page is a public site to politely record comments on the gPTP code base
 | [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | LinkLayerAddress::toOctetArray and LinkLayerAddress(uint8_t *)  | Method does not verify if pointer is valid. Might segfault(DavidC)  | It should be fixed  | Issue [#241](https://github.com/AVnu/Open-AVB/issues/241)  |
 | [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | InterfaceName::~InterfaceName()  | destructor does not delete this->name created at the constructor (DavidC) | It should be fixed  | Issue [#242](https://github.com/AVnu/Open-AVB/issues/242)  |
 | [avbts_osnet.hpp](https://github.com/AVnu/Open-AVB/blob/master/daemons/gptp/common/avbts_osnet.hpp) | InterfaceName::toString | if string is null, strncpy might fail silently and the method returns successfully (DavidC)  | It should be fixed  | Issue [#241](https://github.com/AVnu/Open-AVB/issues/241)  |
-| [PTPMessageCommon](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L522) | PTPMessageCommon::buildCommonHeader  | correctionField assumes Little-endian Machine. We should be able to detect endianness either in compile or run time and set this value accordingly (DavidC)  |   |   | 
+| [PTPMessageCommon](https://github.com/AVnu/Open-AVB/blob/open-avb-next/daemons/gptp/common/ptp_message.cpp#L522) | PTPMessageCommon::buildCommonHeader  | correctionField assumes Little-endian Machine. We should be able to detect endianness and set value accordingly (DavidC)  | It should be fixed  | Issue [#243](https://github.com/AVnu/Open-AVB/issues/243)  | 
 |   |   |   |   |   |
 
 
