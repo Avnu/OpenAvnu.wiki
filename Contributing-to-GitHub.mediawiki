@@ -1,0 +1,10 @@
+[[Get the source]] then Read the following:
+*https://guides.github.com/activities/contributing-to-open-source/
+*https://github.com/AVnu/Open-AVB/wiki/OpenAVB-Branch-Policy
+*http://avnu.github.io/Open-AVB/gitworkflow.html
+In short:
+*Create a GitHub account
+*Fork Open-AVB on the site
+*Checkout open-avb-next and branch
+*Push changes to your account, NOT the AVnu account this will fail.
+*Create a pull request for your branch
