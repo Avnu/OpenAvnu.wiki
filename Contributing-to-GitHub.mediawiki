@@ -1,4 +1,4 @@
-[[Get the source]] then Read the following:
+[[getting-the-source|Get the source]] then Read the following:
 *https://guides.github.com/activities/contributing-to-open-source/
 *https://github.com/AVnu/Open-AVB/wiki/OpenAVB-Branch-Policy
 *http://avnu.github.io/Open-AVB/gitworkflow.html
@@ -8,3 +8,4 @@ In short:
 *Checkout open-avb-next and branch
 *Push changes to your account, NOT the AVnu account this will fail.
 *Create a pull request for your branch
+More to details to be added later.
