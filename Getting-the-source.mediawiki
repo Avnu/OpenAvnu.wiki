@@ -1,4 +1,4 @@
-== Getting the source==
+== Getting the source ==
 *Use the following command to install the required packages
 **sudo apt-get install libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev cmake libpcap-dev libreadline-dev libpci-dev libsndfile-dev libjack-jackd2-dev
 **There might be a few more that I missed because it was already installed.
@@ -13,7 +13,7 @@
 **cd avdecc-lib
 **git submodule init; git submodule update
 
-=== Building ===
+== Building ==
 *From the Open-AVB directory do:
 *cd avdecc-lib/jdksavdecc-c/
 *cmake .
