@@ -1,4 +1,4 @@
-[[getting-the-source|Get the source]] then Read the following:
+[[getting-the-source|Get the source]] then read the following:
 *https://guides.github.com/activities/contributing-to-open-source/
 *https://github.com/AVnu/Open-AVB/wiki/OpenAVB-Branch-Policy
 *http://avnu.github.io/Open-AVB/gitworkflow.html
