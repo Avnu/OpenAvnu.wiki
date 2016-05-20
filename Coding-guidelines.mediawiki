@@ -1,1 +1,3 @@
-Coding guidelines
+*TODO
+*Coding convention seems to be the same as the Linux kernel ?
+*Is columns limited to 80 ?
