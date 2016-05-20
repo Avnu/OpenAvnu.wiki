@@ -8,4 +8,9 @@ In short:
 *Checkout open-avb-next and branch
 *Push changes to your account, NOT the AVnu account this will fail.
 *Create a pull request for your branch
-More to details to be added later.
+
+
+=Coding guidelines=
+TODO
+Coding convention seems to be the same as the Linux kernel ?
+Is columns limited to 80 ?
