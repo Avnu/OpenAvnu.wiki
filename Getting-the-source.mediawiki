@@ -5,7 +5,7 @@
 *Get the sources
 **git clone https://github.com/AVnu/Open-AVB.git
 **cd Open-AVB
-**Edit .gitmodules - committed to open-avb-next
+**Edit .gitmodules - committed to open-avb-next so probably not required anymore.
 ***Old: url = git@github.com:cpputest/cpputest.git
 ***New: url = ../../cpputest/cpputest.git
 **git submodule init; git submodule sync; git submodule update
