@@ -2,7 +2,11 @@
 **sudo apt-get install libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev cmake libpcap-dev libreadline-dev libpci-dev libsndfile-dev libjack-jackd2-dev libasound2 libasound2-dev
 **There might be a few more that I missed because it was already installed.
 
-*Get the sources
+*git clone --recursive https://github.com/AVnu/Open-AVB.git
+**Will work once cpputest url fix is merged to master
+**For now get cpputest manually
+
+*Get the sources - The OLD hard way
 **git clone https://github.com/AVnu/Open-AVB.git
 **cd Open-AVB
 **Edit .gitmodules - committed to open-avb-next so probably not required anymore.
@@ -12,9 +16,6 @@
 **cd avdecc-lib
 **git submodule init; git submodule update
 
-*git clone --recursive https://github.com/AVnu/Open-AVB.git
-**Will work once cpputest url fix is merged to master
-**For now get cpputest manually
 
 == Building ==
 From the Open-AVB directory do:
