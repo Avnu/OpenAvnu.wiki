@@ -1,5 +1,5 @@
 *Use the following command to install the required packages
-**sudo apt-get install libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev cmake libpcap-dev libreadline-dev libpci-dev libsndfile-dev libjack-jackd2-dev
+**sudo apt-get install libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev cmake libpcap-dev libreadline-dev libpci-dev libsndfile-dev libjack-jackd2-dev libasound2 libasound2-dev
 **There might be a few more that I missed because it was already installed.
 
 *Get the sources
